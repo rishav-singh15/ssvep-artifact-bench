@@ -1,5 +1,7 @@
 # Where denoising buys calibration-free SSVEP performance, and where it doesn't
 
+**[Open the live app](https://ssvep-artifact-bench.streamlit.app)** to break a real EEG trial and watch the decoder change its mind. No install needed.
+
 <!-- HEADLINE:START -->
 **Headline.** With 0.6 s of EEG and mixed artifacts at −5 dB, the best denoiser for a decoder *calibrated on the wearer* (eTRCA) is a network trained on generic EEG, and it lifts accuracy from 13.7% to 29.2% (+15.5 points, 95% CI +12.6 to +18.6, Holm-adjusted p < 0.001). For a *calibration-free* decoder (FBCCA), the best one is a network trained on this dataset, and it does not clearly change accuracy: 12.9% to 13.6% (+0.7 points, 95% CI −0.3 to +1.6, Holm-adjusted p = 1). n = 35 people. Chance is 2.5%.
 <!-- HEADLINE:END -->
