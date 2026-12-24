@@ -1,0 +1,18 @@
+{
+ "subjects": [
+  4,
+  29
+ ],
+ "conditions_compared": 2052,
+ "conditions_that_differ": 0,
+ "largest_difference_in_accuracy": 0.0,
+ "source_fingerprint": "27a8b2b7c2b26ace",
+ "versions": {
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.1.2",
+  "torch": "2.16.0"
+ }
+}

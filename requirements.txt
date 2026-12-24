@@ -1,0 +1,8 @@
+# Runtime of the Streamlit app only. No torch, no MNE: the app reads results/ and sample/.
+streamlit==1.69.0
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+plotly==7.2.0
+pyarrow==26.0.1
+pyyaml==6.0.5

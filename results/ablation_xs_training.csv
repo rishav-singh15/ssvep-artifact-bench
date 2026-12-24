@@ -1,0 +1,281 @@
+subject,denoiser,trained_on,snr_db,window_s,accuracy
+1,none,clean,-5,0.6,0.204167
+2,none,clean,-5,0.6,0.0875
+3,none,clean,-5,0.6,0.05
+4,none,clean,-5,0.6,0.225
+5,none,clean,-5,0.6,0.05
+6,none,clean,-5,0.6,0.108333
+7,none,clean,-5,0.6,0.158333
+8,none,clean,-5,0.6,0.0875
+9,none,clean,-5,0.6,0.183333
+10,none,clean,-5,0.6,0.0916667
+11,none,clean,-5,0.6,0.0625
+12,none,clean,-5,0.6,0.170833
+13,none,clean,-5,0.6,0.05
+14,none,clean,-5,0.6,0.158333
+15,none,clean,-5,0.6,0.183333
+16,none,clean,-5,0.6,0.116667
+17,none,clean,-5,0.6,0.129167
+18,none,clean,-5,0.6,0.270833
+19,none,clean,-5,0.6,0.0375
+20,none,clean,-5,0.6,0.075
+21,none,clean,-5,0.6,0.120833
+22,none,clean,-5,0.6,0.308333
+23,none,clean,-5,0.6,0.05
+24,none,clean,-5,0.6,0.2375
+25,none,clean,-5,0.6,0.1875
+26,none,clean,-5,0.6,0.241667
+27,none,clean,-5,0.6,0.108333
+28,none,clean,-5,0.6,0.204167
+29,none,clean,-5,0.6,0.0666667
+30,none,clean,-5,0.6,0.05
+31,none,clean,-5,0.6,0.233333
+32,none,clean,-5,0.6,0.3125
+33,none,clean,-5,0.6,0.0791667
+34,none,clean,-5,0.6,0.233333
+35,none,clean,-5,0.6,0.1375
+1,none,same noise and denoiser,-5,0.6,0.175
+2,none,same noise and denoiser,-5,0.6,0.125
+3,none,same noise and denoiser,-5,0.6,0.433333
+4,none,same noise and denoiser,-5,0.6,0.104167
+5,none,same noise and denoiser,-5,0.6,0.170833
+6,none,same noise and denoiser,-5,0.6,0.104167
+7,none,same noise and denoiser,-5,0.6,0.1125
+8,none,same noise and denoiser,-5,0.6,0.1625
+9,none,same noise and denoiser,-5,0.6,0.145833
+10,none,same noise and denoiser,-5,0.6,0.133333
+11,none,same noise and denoiser,-5,0.6,0.0625
+12,none,same noise and denoiser,-5,0.6,0.0833333
+13,none,same noise and denoiser,-5,0.6,0.0333333
+14,none,same noise and denoiser,-5,0.6,0.195833
+15,none,same noise and denoiser,-5,0.6,0.1875
+16,none,same noise and denoiser,-5,0.6,0.116667
+17,none,same noise and denoiser,-5,0.6,0.0916667
+18,none,same noise and denoiser,-5,0.6,0.3
+19,none,same noise and denoiser,-5,0.6,0.0583333
+20,none,same noise and denoiser,-5,0.6,0.1875
+21,none,same noise and denoiser,-5,0.6,0.133333
+22,none,same noise and denoiser,-5,0.6,0.25
+23,none,same noise and denoiser,-5,0.6,0.0666667
+24,none,same noise and denoiser,-5,0.6,0.325
+25,none,same noise and denoiser,-5,0.6,0.129167
+26,none,same noise and denoiser,-5,0.6,0.216667
+27,none,same noise and denoiser,-5,0.6,0.1125
+28,none,same noise and denoiser,-5,0.6,0.233333
+29,none,same noise and denoiser,-5,0.6,0.0458333
+30,none,same noise and denoiser,-5,0.6,0.166667
+31,none,same noise and denoiser,-5,0.6,0.183333
+32,none,same noise and denoiser,-5,0.6,0.316667
+33,none,same noise and denoiser,-5,0.6,0.120833
+34,none,same noise and denoiser,-5,0.6,0.116667
+35,none,same noise and denoiser,-5,0.6,0.216667
+1,none,clean,-5,1,0.279167
+2,none,clean,-5,1,0.1375
+3,none,clean,-5,1,0.0833333
+4,none,clean,-5,1,0.320833
+5,none,clean,-5,1,0.116667
+6,none,clean,-5,1,0.258333
+7,none,clean,-5,1,0.2875
+8,none,clean,-5,1,0.175
+9,none,clean,-5,1,0.2625
+10,none,clean,-5,1,0.141667
+11,none,clean,-5,1,0.0625
+12,none,clean,-5,1,0.283333
+13,none,clean,-5,1,0.125
+14,none,clean,-5,1,0.279167
+15,none,clean,-5,1,0.275
+16,none,clean,-5,1,0.154167
+17,none,clean,-5,1,0.1875
+18,none,clean,-5,1,0.329167
+19,none,clean,-5,1,0.0583333
+20,none,clean,-5,1,0.0708333
+21,none,clean,-5,1,0.225
+22,none,clean,-5,1,0.320833
+23,none,clean,-5,1,0.05
+24,none,clean,-5,1,0.329167
+25,none,clean,-5,1,0.279167
+26,none,clean,-5,1,0.35
+27,none,clean,-5,1,0.204167
+28,none,clean,-5,1,0.341667
+29,none,clean,-5,1,0.0833333
+30,none,clean,-5,1,0.05
+31,none,clean,-5,1,0.333333
+32,none,clean,-5,1,0.370833
+33,none,clean,-5,1,0.075
+34,none,clean,-5,1,0.408333
+35,none,clean,-5,1,0.241667
+1,none,same noise and denoiser,-5,1,0.2125
+2,none,same noise and denoiser,-5,1,0.241667
+3,none,same noise and denoiser,-5,1,0.616667
+4,none,same noise and denoiser,-5,1,0.254167
+5,none,same noise and denoiser,-5,1,0.341667
+6,none,same noise and denoiser,-5,1,0.254167
+7,none,same noise and denoiser,-5,1,0.233333
+8,none,same noise and denoiser,-5,1,0.358333
+9,none,same noise and denoiser,-5,1,0.35
+10,none,same noise and denoiser,-5,1,0.283333
+11,none,same noise and denoiser,-5,1,0.0708333
+12,none,same noise and denoiser,-5,1,0.166667
+13,none,same noise and denoiser,-5,1,0.0375
+14,none,same noise and denoiser,-5,1,0.395833
+15,none,same noise and denoiser,-5,1,0.283333
+16,none,same noise and denoiser,-5,1,0.225
+17,none,same noise and denoiser,-5,1,0.133333
+18,none,same noise and denoiser,-5,1,0.370833
+19,none,same noise and denoiser,-5,1,0.2125
+20,none,same noise and denoiser,-5,1,0.370833
+21,none,same noise and denoiser,-5,1,0.2625
+22,none,same noise and denoiser,-5,1,0.420833
+23,none,same noise and denoiser,-5,1,0.108333
+24,none,same noise and denoiser,-5,1,0.5125
+25,none,same noise and denoiser,-5,1,0.2375
+26,none,same noise and denoiser,-5,1,0.354167
+27,none,same noise and denoiser,-5,1,0.2
+28,none,same noise and denoiser,-5,1,0.466667
+29,none,same noise and denoiser,-5,1,0.0625
+30,none,same noise and denoiser,-5,1,0.2125
+31,none,same noise and denoiser,-5,1,0.320833
+32,none,same noise and denoiser,-5,1,0.658333
+33,none,same noise and denoiser,-5,1,0.129167
+34,none,same noise and denoiser,-5,1,0.229167
+35,none,same noise and denoiser,-5,1,0.529167
+1,ld_edn,clean,-5,0.6,0.208333
+2,ld_edn,clean,-5,0.6,0.1
+3,ld_edn,clean,-5,0.6,0.0541667
+4,ld_edn,clean,-5,0.6,0.279167
+5,ld_edn,clean,-5,0.6,0.0625
+6,ld_edn,clean,-5,0.6,0.133333
+7,ld_edn,clean,-5,0.6,0.216667
+8,ld_edn,clean,-5,0.6,0.133333
+9,ld_edn,clean,-5,0.6,0.229167
+10,ld_edn,clean,-5,0.6,0.104167
+11,ld_edn,clean,-5,0.6,0.0625
+12,ld_edn,clean,-5,0.6,0.183333
+13,ld_edn,clean,-5,0.6,0.0416667
+14,ld_edn,clean,-5,0.6,0.191667
+15,ld_edn,clean,-5,0.6,0.2125
+16,ld_edn,clean,-5,0.6,0.116667
+17,ld_edn,clean,-5,0.6,0.1125
+18,ld_edn,clean,-5,0.6,0.329167
+19,ld_edn,clean,-5,0.6,0.0291667
+20,ld_edn,clean,-5,0.6,0.0916667
+21,ld_edn,clean,-5,0.6,0.154167
+22,ld_edn,clean,-5,0.6,0.358333
+23,ld_edn,clean,-5,0.6,0.0583333
+24,ld_edn,clean,-5,0.6,0.283333
+25,ld_edn,clean,-5,0.6,0.183333
+26,ld_edn,clean,-5,0.6,0.304167
+27,ld_edn,clean,-5,0.6,0.116667
+28,ld_edn,clean,-5,0.6,0.229167
+29,ld_edn,clean,-5,0.6,0.0416667
+30,ld_edn,clean,-5,0.6,0.0583333
+31,ld_edn,clean,-5,0.6,0.266667
+32,ld_edn,clean,-5,0.6,0.3375
+33,ld_edn,clean,-5,0.6,0.0791667
+34,ld_edn,clean,-5,0.6,0.241667
+35,ld_edn,clean,-5,0.6,0.158333
+1,ld_edn,same noise and denoiser,-5,0.6,0.208333
+2,ld_edn,same noise and denoiser,-5,0.6,0.191667
+3,ld_edn,same noise and denoiser,-5,0.6,0.5375
+4,ld_edn,same noise and denoiser,-5,0.6,0.170833
+5,ld_edn,same noise and denoiser,-5,0.6,0.208333
+6,ld_edn,same noise and denoiser,-5,0.6,0.1875
+7,ld_edn,same noise and denoiser,-5,0.6,0.15
+8,ld_edn,same noise and denoiser,-5,0.6,0.179167
+9,ld_edn,same noise and denoiser,-5,0.6,0.166667
+10,ld_edn,same noise and denoiser,-5,0.6,0.2125
+11,ld_edn,same noise and denoiser,-5,0.6,0.0625
+12,ld_edn,same noise and denoiser,-5,0.6,0.1125
+13,ld_edn,same noise and denoiser,-5,0.6,0.0291667
+14,ld_edn,same noise and denoiser,-5,0.6,0.283333
+15,ld_edn,same noise and denoiser,-5,0.6,0.275
+16,ld_edn,same noise and denoiser,-5,0.6,0.175
+17,ld_edn,same noise and denoiser,-5,0.6,0.129167
+18,ld_edn,same noise and denoiser,-5,0.6,0.395833
+19,ld_edn,same noise and denoiser,-5,0.6,0.1125
+20,ld_edn,same noise and denoiser,-5,0.6,0.229167
+21,ld_edn,same noise and denoiser,-5,0.6,0.2125
+22,ld_edn,same noise and denoiser,-5,0.6,0.366667
+23,ld_edn,same noise and denoiser,-5,0.6,0.0833333
+24,ld_edn,same noise and denoiser,-5,0.6,0.425
+25,ld_edn,same noise and denoiser,-5,0.6,0.208333
+26,ld_edn,same noise and denoiser,-5,0.6,0.3375
+27,ld_edn,same noise and denoiser,-5,0.6,0.204167
+28,ld_edn,same noise and denoiser,-5,0.6,0.275
+29,ld_edn,same noise and denoiser,-5,0.6,0.0541667
+30,ld_edn,same noise and denoiser,-5,0.6,0.254167
+31,ld_edn,same noise and denoiser,-5,0.6,0.279167
+32,ld_edn,same noise and denoiser,-5,0.6,0.441667
+33,ld_edn,same noise and denoiser,-5,0.6,0.120833
+34,ld_edn,same noise and denoiser,-5,0.6,0.154167
+35,ld_edn,same noise and denoiser,-5,0.6,0.345833
+1,ld_edn,clean,-5,1,0.295833
+2,ld_edn,clean,-5,1,0.15
+3,ld_edn,clean,-5,1,0.0833333
+4,ld_edn,clean,-5,1,0.3875
+5,ld_edn,clean,-5,1,0.125
+6,ld_edn,clean,-5,1,0.245833
+7,ld_edn,clean,-5,1,0.35
+8,ld_edn,clean,-5,1,0.241667
+9,ld_edn,clean,-5,1,0.333333
+10,ld_edn,clean,-5,1,0.125
+11,ld_edn,clean,-5,1,0.0708333
+12,ld_edn,clean,-5,1,0.2875
+13,ld_edn,clean,-5,1,0.1
+14,ld_edn,clean,-5,1,0.320833
+15,ld_edn,clean,-5,1,0.345833
+16,ld_edn,clean,-5,1,0.154167
+17,ld_edn,clean,-5,1,0.179167
+18,ld_edn,clean,-5,1,0.366667
+19,ld_edn,clean,-5,1,0.0708333
+20,ld_edn,clean,-5,1,0.0708333
+21,ld_edn,clean,-5,1,0.279167
+22,ld_edn,clean,-5,1,0.375
+23,ld_edn,clean,-5,1,0.0375
+24,ld_edn,clean,-5,1,0.429167
+25,ld_edn,clean,-5,1,0.3375
+26,ld_edn,clean,-5,1,0.379167
+27,ld_edn,clean,-5,1,0.254167
+28,ld_edn,clean,-5,1,0.358333
+29,ld_edn,clean,-5,1,0.0958333
+30,ld_edn,clean,-5,1,0.0833333
+31,ld_edn,clean,-5,1,0.416667
+32,ld_edn,clean,-5,1,0.470833
+33,ld_edn,clean,-5,1,0.0958333
+34,ld_edn,clean,-5,1,0.4375
+35,ld_edn,clean,-5,1,0.258333
+1,ld_edn,same noise and denoiser,-5,1,0.266667
+2,ld_edn,same noise and denoiser,-5,1,0.295833
+3,ld_edn,same noise and denoiser,-5,1,0.733333
+4,ld_edn,same noise and denoiser,-5,1,0.383333
+5,ld_edn,same noise and denoiser,-5,1,0.433333
+6,ld_edn,same noise and denoiser,-5,1,0.316667
+7,ld_edn,same noise and denoiser,-5,1,0.291667
+8,ld_edn,same noise and denoiser,-5,1,0.4875
+9,ld_edn,same noise and denoiser,-5,1,0.4
+10,ld_edn,same noise and denoiser,-5,1,0.391667
+11,ld_edn,same noise and denoiser,-5,1,0.0958333
+12,ld_edn,same noise and denoiser,-5,1,0.216667
+13,ld_edn,same noise and denoiser,-5,1,0.05
+14,ld_edn,same noise and denoiser,-5,1,0.479167
+15,ld_edn,same noise and denoiser,-5,1,0.4125
+16,ld_edn,same noise and denoiser,-5,1,0.266667
+17,ld_edn,same noise and denoiser,-5,1,0.2
+18,ld_edn,same noise and denoiser,-5,1,0.45
+19,ld_edn,same noise and denoiser,-5,1,0.245833
+20,ld_edn,same noise and denoiser,-5,1,0.445833
+21,ld_edn,same noise and denoiser,-5,1,0.320833
+22,ld_edn,same noise and denoiser,-5,1,0.583333
+23,ld_edn,same noise and denoiser,-5,1,0.141667
+24,ld_edn,same noise and denoiser,-5,1,0.65
+25,ld_edn,same noise and denoiser,-5,1,0.35
+26,ld_edn,same noise and denoiser,-5,1,0.5375
+27,ld_edn,same noise and denoiser,-5,1,0.320833
+28,ld_edn,same noise and denoiser,-5,1,0.566667
+29,ld_edn,same noise and denoiser,-5,1,0.075
+30,ld_edn,same noise and denoiser,-5,1,0.333333
+31,ld_edn,same noise and denoiser,-5,1,0.4125
+32,ld_edn,same noise and denoiser,-5,1,0.7875
+33,ld_edn,same noise and denoiser,-5,1,0.1375
+34,ld_edn,same noise and denoiser,-5,1,0.325
+35,ld_edn,same noise and denoiser,-5,1,0.7

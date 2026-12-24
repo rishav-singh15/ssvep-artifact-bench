@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssvep-artifact-bench"
+version = "0.1.0"
+description = "Where does denoising buy calibration-free SSVEP performance? An artifact-injection benchmark."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rishav Singh" }]
+dependencies = ["numpy>=2.0", "scipy>=1.13", "pandas>=2.2", "pyyaml>=6.0", "pyarrow>=16"]
+
+[project.optional-dependencies]
+experiments = ["scikit-learn>=1.5", "h5py>=3.11", "matplotlib>=3.9"]
+learned = ["torch>=2.4"]
+app = ["streamlit>=1.40", "plotly>=5.24"]
+moabb = ["moabb>=1.2"]
+
+[project.urls]
+Homepage = "https://github.com/rishav-singh15/ssvep-artifact-bench"
+
+[tool.setuptools.packages.find]
+include = ["ssvep_bench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# `pytest -q` runs the fast suite. `pytest -m real` or `pytest -m slow` override this filter.
+addopts = "-m 'not real and not slow'"
+markers = [
+    "real: needs at least 5 cached subjects of the real benchmark (scripts/download_data.py)",
+    "slow: statistical checks that repeat many times",
+]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["E501", "E741"]  # `ruff format` keeps code to 120 columns; long strings stay whole

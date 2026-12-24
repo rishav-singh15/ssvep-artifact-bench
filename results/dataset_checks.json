@@ -1,0 +1,22 @@
+{
+ "n_subjects": 35,
+ "targets_whose_strongest_design_frequency_is_their_own": 0.96,
+ "visual_latency_s_mean": 0.138,
+ "visual_latency_s_sd": 0.011,
+ "visual_latency_s_assumed": 0.14,
+ "phase_fit_if_phase_follows_frequency_order": 0.955,
+ "phase_fit_if_phase_follows_array_order": 0.145,
+ "power_at_50hz_relative_to_45_and_55hz_db": -9.3,
+ "oz_rms_uv_median": 12.1,
+ "evoked_against_everything_else_at_oz_1s_db": -10.7,
+ "clean_trials_over_5x_the_subjects_median_rms": 82,
+ "trials_in_total": 8400,
+ "subjects_with_such_trials": 9,
+ "share_of_blink_power_between_6_and_90hz": 0.033,
+ "share_of_muscle_power_between_6_and_90hz": 0.598,
+ "channel_names_match_loc_file": true,
+ "electrode_at_index_24_and_32": [
+  "C5",
+  "M1"
+ ]
+}

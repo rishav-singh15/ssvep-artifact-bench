@@ -1,0 +1,7 @@
+step,median_ms,p95_ms,n
+"decode: FBCCA, 1 s",1.50728,1.60013,200
+"decode: eTRCA, 1 s",1.947,2.11983,200
+denoise: ICA projection,0.018397,0.027799,200
+"denoise: learned network, 9 channels",5.5454,5.96372,200
+denoise: regression,0.047801,0.0787447,200
+"filter bank, 5 bands",2.60522,2.82547,200

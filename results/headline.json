@@ -1,0 +1,53 @@
+{
+ "run": "default",
+ "window_s": 0.6,
+ "snr_db": -5.0,
+ "artifact": "mixed",
+ "fbcca_clean_acc": 0.3451190657142857,
+ "fbcca_none_acc": 0.12940477714285714,
+ "fbcca_best_denoiser": "ld_indomain",
+ "fbcca_best_acc": 0.1360713742857143,
+ "fbcca_delta_pp": 0.6666597142857142,
+ "fbcca_delta_ci": [
+  -0.285720878571428,
+  1.6309531499999994
+ ],
+ "fbcca_p_holm": 1.0,
+ "fbcca_n_improved": 20,
+ "etrca_within_clean_acc": 0.8571428857142857,
+ "etrca_within_none_acc": 0.13702379714285715,
+ "etrca_within_best_denoiser": "ld_edn",
+ "etrca_within_best_acc": 0.29249991142857146,
+ "etrca_within_delta_pp": 15.547611428571425,
+ "etrca_within_delta_ci": [
+  12.583316842857142,
+  18.559819357142853
+ ],
+ "etrca_within_p_holm": 3.06088e-05,
+ "etrca_within_n_improved": 34,
+ "xs_etrca_clean_acc": 0.4130951914285714,
+ "xs_etrca_none_acc": 0.14488088857142858,
+ "xs_etrca_best_denoiser": "ld_indomain",
+ "xs_etrca_best_acc": 0.16654763714285717,
+ "xs_etrca_delta_pp": 2.166674857142857,
+ "xs_etrca_delta_ci": [
+  1.333343707142857,
+  3.0238177214285717
+ ],
+ "xs_etrca_p_holm": 0.00703797,
+ "xs_etrca_n_improved": 25,
+ "usable_threshold": 0.7,
+ "usable_window_s": 1.0,
+ "snr_where_fbcca_best_below_70pct": "clean",
+ "fbcca_best_acc_by_level_at_long_window": {
+  "clean": 0.6580952,
+  "+5 dB": 0.5672619428571429,
+  "0 dB": 0.5204761862857143,
+  "\u22125 dB": 0.3207142571428572,
+  "\u221210 dB": 0.22571427428571428
+ },
+ "n_subjects": 35,
+ "artifact_source": "eegdenoisenet",
+ "source_fingerprint": "27a8b2b7c2b26ace",
+ "git_commit": null
+}

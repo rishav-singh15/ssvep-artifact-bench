@@ -1,0 +1,26 @@
+# data is fetched by scripts/download_data.py, never committed
+data/raw/
+data/cache/
+*.mat
+*.npy
+!sample/*.npy
+
+# large, regenerable
+results/raw_predictions_*.parquet
+results/.parts/
+results/smoke/
+results/mine/
+models/*.ckpt
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+.streamlit/secrets.toml
+.DS_Store
